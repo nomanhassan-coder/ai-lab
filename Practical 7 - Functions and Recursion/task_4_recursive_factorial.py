@@ -10,4 +10,4 @@ number = int(input("Enter a non-negative integer: "))
 try:
     print(f"{number}! = {factorial(number)}")
 except ValueError as error:
-    raise SystemExit(str(error)) from error
+    raise SystemExit(str(error)) from None

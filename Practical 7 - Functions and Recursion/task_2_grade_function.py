@@ -14,4 +14,4 @@ marks = float(input("Marks (0-100): "))
 try:
     print(f"Grade: {grade(marks)}")
 except ValueError as error:
-    raise SystemExit(str(error)) from error
+    raise SystemExit(str(error)) from None
